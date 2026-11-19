@@ -1,2 +1,5 @@
 .DS_Store
 .vscode/
+
+# Local copies of unused original assets
+/.local-archive/
